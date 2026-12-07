@@ -1,0 +1,23 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+.venv-*/
+venv/
+env/
+
+# Local caches and trained models
+.cache/
+*.joblib
+*.pkl
+*.pickle
+
+# Local environment files
+.env
+.env.*
+!.env.example
+
+# macOS
+.DS_Store
